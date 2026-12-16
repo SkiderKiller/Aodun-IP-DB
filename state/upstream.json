@@ -1,7 +1,7 @@
 {
   "asset": "geolite2-city-ipv4.csv.7z",
-  "sha256": "458754e7669fabb349e47f939e63e24437ac275bc8f6c3bbe59891627b1c296d",
+  "sha256": "6ce9267b7a6c92a37ec1beebaa7c314eba692a255573bacf5371e0087f9298e2",
   "upstream_published": "2026-06-13T17:17:15Z",
-  "built_at": "2026-12-13T17:33:31Z",
-  "release_tag": "v2026-12-13"
+  "built_at": "2026-12-16T14:18:08Z",
+  "release_tag": "v2026-12-16"
 }
